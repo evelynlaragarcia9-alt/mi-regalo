@@ -1,0 +1,10 @@
+body {
+    margin: 0;
+    padding: 0;
+    overflow: hidden; /* Evita barras de desplazamiento */
+    background-color: #1a1b26; /* Color oscuro de fondo */
+}
+
+canvas {
+    display: block; /* Asegura que el canvas ocupe todo el espacio */
+}
